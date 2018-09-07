@@ -1,3 +1,7 @@
 Welcome to the programmingProject wiki!
 
-my game will play like.....
+my game will play like frogger with moving objects you have to avoid
+while traversing vertical up to the safe zone
+
+
+
